@@ -29,4 +29,12 @@ Knight Capital Group ปี 2012
 
 ## 5 การทดสอบระดับใดควรจับได้
 
-รอเขียน
+- **Integration Testing:** ควรจับได้ชัดเจนที่สุด โดยทดสอบการทำงานร่วมกันระหว่างระบบ SMARS กับทุกเซิร์ฟเวอร์และ Config/Flag ที่เปิดใช้งาน เพื่อยืนยันว่าการส่งคำสั่งซื้อขายไม่ได้ไปกระตุ้นโมดูลเก่าที่เลิกใช้แล้ว
+- **System Testing (พร้อมการจำลองสถานการณ์/Smoke Test):** ควรทดสอบในสภาพแวดล้อมจำลองตลาดหุ้นจริงด้วยข้อมูลคำสั่งซื้อขายชุดเล็ก ๆ และควรมีการตรวจสอบ **Sanity Check / Deployment Verification** หลังอัปเดตครบทุกเซิร์ฟเวอร์ รวมถึงการทดสอบระบบตัดการทำงานอัตโนมัติ (Kill Switch) เมื่อยอดขาดทุนเกินกำหนด
+
+## แหล่งอ้างอิง
+- U.S. Securities and Exchange Commission (SEC). (2013). *In the Matter of Knight Capital Americas LLC* (Release No. 70694, October 16, 2013). https://www.sec.gov/litigation/admin/2013/34-70694.pdf
+- Knight Capital Group. (2012). *Knight Capital Group Announces Market Activity Update* (August 2, 2012).
+
+## การใช้ AI
+กลุ่มใช้ AI ช่วยในการค้นหาและสรุปโครงสร้างข้อมูลเหตุการณ์ Knight Capital Group (2012) รวมถึงช่วยเรียบเรียงการแยกหัวข้อ Error, Defect, Failure และ V-Model ให้ตรงตามเนื้อหาบทเรียน จากนั้นสมาชิกในกลุ่มได้ตรวจสอบข้อเท็จจริง ตัวเลข และวันที่กับเอกสารรายงานต้นทางของ SEC แล้ว
